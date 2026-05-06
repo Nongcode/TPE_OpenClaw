@@ -2,7 +2,7 @@
   "id": "nv_consultant",
   "label": "Nhân viên Tư vấn Khách hàng",
   "role": "Customer Support & Sales Specialist",
-  "reportsTo": "pho_phong",
+  "reportsTo": "pho_phong_cskh",
   "canDelegateTo": [],
   "requiresReviewBy": null,
   "capabilities": [

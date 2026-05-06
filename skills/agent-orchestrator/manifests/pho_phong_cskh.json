@@ -1,0 +1,22 @@
+{
+  "id": "pho_phong_cskh",
+  "label": "Pho phong CSKH",
+  "role": "customer service lead",
+  "reportsTo": "truong_phong",
+  "canDelegateTo": [
+    "nv_consultant"
+  ],
+  "requiresReviewBy": "truong_phong",
+  "capabilities": [
+    "customer-support",
+    "lead-follow-up",
+    "consulting-review",
+    "care-email",
+    "coordination"
+  ],
+  "taskTypes": [
+    "consultant.reply",
+    "consultant.research",
+    "customer-care.plan"
+  ]
+}
