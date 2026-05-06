@@ -29,7 +29,7 @@ Workflow hien tai:
 
 - Can co 5 agent: `pho_phong`, `nv_content`, `nv_prompt`, `nv_media`, `media_video`.
 - Neu co nhieu tai khoan/instance pho_phong, moi lan goi CLI phai truyen `--manager-instance-id <manager-instance-code>` de tach state, conversation, va worker session theo tung pho_phong.
-- Hai manager instance mac dinh de test song song: `mgr_pho_phong_A` va `mgr_pho_phong_B`; ca hai dung chung worker templates `nv_content`, `nv_prompt`, `nv_media`.
+- Ba manager instance mac dinh de test song song: `mgr_pho_phong_A`, `mgr_pho_phong_B`, `mgr_pho_phong_C`; ca ba dung chung worker templates `nv_content`, `nv_prompt`, `nv_media`.
 - `pho_phong.subagents.allowAgents` phai co `nv_prompt`.
 - `nv_prompt` dung workspace `C:/Users/PHAMDUCLONG/.openclaw/workspace_prompt`.
 - `nv_media` dung prompt package tu `nv_prompt`, khong con mac dinh background-only.
@@ -90,7 +90,7 @@ Workflow hien tai:
 
 Dung OpenClaw home trung voi workspace/session hien tai. Tren may test nay la `C:/Users/PHAMDUCLONG/.openclaw`; khong dung home cua user khac.
 
-Neu session key hien tai co segment `mgr_pho_phong_A` hoac `mgr_pho_phong_B`, phai dung dung segment do cho `--manager-instance-id`. Neu khong co segment manager trong session key, suy ra theo tai khoan dang nhap: `pho_phong_a` dung `mgr_pho_phong_A`, `pho_phong_b` dung `mgr_pho_phong_B`.
+Neu session key hien tai co segment `mgr_pho_phong_A`, `mgr_pho_phong_B`, hoac `mgr_pho_phong_C`, phai dung dung segment do cho `--manager-instance-id`. Neu khong co segment manager trong session key, suy ra theo tai khoan dang nhap: `pho_phong_a` dung `mgr_pho_phong_A`, `pho_phong_b` dung `mgr_pho_phong_B`, `pho_phong_c` dung `mgr_pho_phong_C`.
 
 Moi manager phai dung file brief rieng trong `workspace_phophong/tmp/` de tranh 2 luong song song ghi de nhau.
 
@@ -104,10 +104,17 @@ Test manager B song song bang cung worker agents:
 node D:/openclaw/skills/agent-orchestrator-test/scripts/orchestrator.js --json --openclaw-home C:/Users/PHAMDUCLONG/.openclaw --from pho_phong --manager-instance-id mgr_pho_phong_B --message-file C:/Users/PHAMDUCLONG/.openclaw/workspace_phophong/tmp/workflow-brief-B.txt
 ```
 
+Test manager C song song bang cung worker agents:
+
+```bash
+node D:/openclaw/skills/agent-orchestrator-test/scripts/orchestrator.js --json --openclaw-home C:/Users/PHAMDUCLONG/.openclaw --from pho_phong --manager-instance-id mgr_pho_phong_C --message-file C:/Users/PHAMDUCLONG/.openclaw/workspace_phophong/tmp/workflow-brief-C.txt
+```
+
 State files duoc tach rieng:
 
 - `workspace_phophong/agent-orchestrator-test/managers/mgr_pho_phong_A/current-workflow.json`
 - `workspace_phophong/agent-orchestrator-test/managers/mgr_pho_phong_B/current-workflow.json`
+- `workspace_phophong/agent-orchestrator-test/managers/mgr_pho_phong_C/current-workflow.json`
 
 ## Bat buoc cho `pho_phong`
 
